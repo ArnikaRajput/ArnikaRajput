@@ -68,17 +68,6 @@
 
 ---
 
-## 📰 Latest Posts from LinkedIn
-
-> ⏳ *Coming Soon via GitHub Actions...*
-
-To enable auto-updating posts from LinkedIn or Medium:
-
-1. Write posts on [Medium](https://medium.com/) or LinkedIn.
-2. Use GitHub Action like [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow).
-3. I can help you configure it if needed.
-
----
 
 ## 📈 GitHub Stats
 
